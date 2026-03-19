@@ -1,0 +1,5 @@
+{
+  "name": "TrigReminder",
+  "description": "A mobile-optimized trigonometry formula reference and quiz app to help you memorize essential identities.",
+  "requestFramePermissions": ["camera"]
+}
